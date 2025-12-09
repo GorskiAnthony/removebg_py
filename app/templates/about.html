@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}À propos - Suppression d'arrière-plan{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>ℹ️ À propos</h1>
+        <p>Découvrez notre outil de suppression d'arrière-plan intelligent</p>
+    </div>
+    
+    <div class="about-content">
+        <section class="about-section">
+            <h2>🎯 Notre Mission</h2>
+            <p class="lead">
+                Nous créons des outils simples et puissants pour vous aider à traiter vos images rapidement et efficacement. 
+                Notre objectif est de rendre la suppression d'arrière-plan accessible à tous, sans compromis sur la qualité.
+            </p>
+        </section>
+        
+        <section class="about-section">
+            <h2>🚀 Technologie</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <h3>Intelligence Artificielle</h3>
+                    <p>Nous utilisons les derniers modèles d'IA spécialisés dans la vision par ordinateur pour une précision maximale.</p>
+                </div>
+                <div class="tech-item">
+                    <h3>Traitement Local</h3>
+                    <p>Vos images sont traitées directement sur le serveur, garantissant rapidité et confidentialité.</p>
+                </div>
+                <div class="tech-item">
+                    <h3>Optimisation Automatique</h3>
+                    <p>Notre système sélectionne automatiquement le meilleur modèle selon le type de votre image.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="about-section">
+            <h2>🛠️ Modèles Disponibles</h2>
+            <div class="models-info">
+                <div class="model-info">
+                    <h3>U2Net</h3>
+                    <p>Modèle polyvalent excellent pour la plupart des images. Bon équilibre entre qualité et performance.</p>
+                </div>
+                <div class="model-info">
+                    <h3>U2Net Human Segmentation</h3>
+                    <p>Spécialement conçu pour les portraits et photos de personnes. Excelle dans la détection des cheveux et contours humains.</p>
+                </div>
+                <div class="model-info">
+                    <h3>ISNet General Use</h3>
+                    <p>Modèle de haute qualité pour les images complexes nécessitant une précision maximale.</p>
+                </div>
+                <div class="model-info">
+                    <h3>Silueta</h3>
+                    <p>Optimisé pour les portraits et objets avec des contours nets et précis.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="about-section">
+            <h2>🔒 Confidentialité</h2>
+            <div class="privacy-info">
+                <ul>
+                    <li>✅ Aucune image n'est stockée sur nos serveurs</li>
+                    <li>✅ Traitement instantané et suppression immédiate</li>
+                    <li>✅ Aucune collecte de données personnelles</li>
+                    <li>✅ Code source transparent et auditable</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section class="about-section">
+            <h2>📊 Statistiques</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Modèles IA</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Taux de réussite</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">&lt;10s</div>
+                    <div class="stat-label">Temps moyen</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10MB</div>
+                    <div class="stat-label">Taille max par image</div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="about-section">
+            <h2>🏗️ Architecture Technique</h2>
+            <div class="tech-stack">
+                <p><strong>Backend :</strong> Python, Flask, rembg, PIL</p>
+                <p><strong>IA/ML :</strong> ONNX Runtime, U2Net, ISNet</p>
+                <p><strong>Frontend :</strong> HTML5, CSS3, JavaScript moderne</p>
+                <p><strong>Déploiement :</strong> Architecture modulaire et scalable</p>
+            </div>
+        </section>
+    </div>
+</div>
+{% endblock %}

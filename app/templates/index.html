@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero-section">
+    <div class="container">
+        <h1 class="hero-title">🎨 Suppression d'arrière-plan</h1>
+        <p class="hero-subtitle">Supprimez automatiquement l'arrière-plan de vos images avec notre IA avancée</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="upload-card">
+        <form id="uploadForm" class="upload-form">
+            <div class="form-group">
+                <label for="model" class="form-label">
+                    <span class="label-text">Modèle de traitement</span>
+                    <span class="label-hint">L'option automatique sélectionne le meilleur modèle pour chaque image</span>
+                </label>
+                <select id="model" name="model" class="form-select">
+                    <option value="auto">🤖 Automatique (recommandé)</option>
+                    {% for model_id, model_name in models.items() %}
+                        <option value="{{ model_id }}">🎯 {{ model_name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="images" class="form-label">
+                    <span class="label-text">Vos images</span>
+                    <span class="label-hint">Formats supportés: JPG, PNG, GIF, WebP (max 10MB par image)</span>
+                </label>
+                <div class="file-input-wrapper">
+                    <input type="file" id="images" name="images" accept="image/*" multiple required class="file-input">
+                    <div class="file-input-display">
+                        <div class="file-icon">📁</div>
+                        <div class="file-text">
+                            <span class="file-main">Cliquez pour sélectionner vos images</span>
+                            <span class="file-sub">ou glissez-déposez ici</span>
+                        </div>
+                    </div>
+                </div>
+                <div id="file-list" class="file-list"></div>
+            </div>
+            
+            <button type="submit" id="submitBtn" class="btn-primary">
+                <span class="btn-icon">✨</span>
+                <span class="btn-text">Supprimer les arrière-plans</span>
+            </button>
+        </form>
+        
+        <div class="progress-section" id="progressSection">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill">
+                    <span class="progress-text" id="progressText">0%</span>
+                </div>
+            </div>
+            <p class="progress-status" id="progressStatus">Traitement en cours...</p>
+        </div>
+        
+        <div class="result-section" id="resultSection">
+            <div class="result-card">
+                <div class="result-icon">✅</div>
+                <h3 class="result-title">Traitement terminé !</h3>
+                <p class="result-message">Vos images ont été traitées avec succès.</p>
+                <a href="#" id="downloadLink" class="btn-success">
+                    <span class="btn-icon">📥</span>
+                    <span class="btn-text">Télécharger le ZIP</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="features-section">
+        <h2>Pourquoi choisir notre outil ?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <h3>IA Avancée</h3>
+                <p>Plusieurs modèles d'IA spécialisés pour différents types d'images</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Rapide</h3>
+                <p>Traitement optimisé pour des résultats en quelques secondes</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Précis</h3>
+                <p>Détection automatique du meilleur modèle selon votre image</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Privé</h3>
+                <p>Vos images sont traitées localement, aucun stockage externe</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/upload.js') }}"></script>
+{% endblock %}

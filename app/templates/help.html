@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+
+{% block title %}Aide - Suppression d'arrière-plan{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>📚 Guide d'utilisation</h1>
+        <p>Apprenez à tirer le meilleur parti de notre outil de suppression d'arrière-plan</p>
+    </div>
+    
+    <div class="help-sections">
+        <section class="help-section">
+            <h2>🚀 Comment utiliser l'outil</h2>
+            <ol class="step-list">
+                <li>
+                    <strong>Choisissez le modèle</strong>
+                    <p>Sélectionnez "Automatique" pour laisser l'IA choisir le meilleur modèle, ou choisissez manuellement selon votre type d'image.</p>
+                </li>
+                <li>
+                    <strong>Sélectionnez vos images</strong>
+                    <p>Cliquez sur le zone de téléchargement ou glissez-déposez vos images. Vous pouvez sélectionner plusieurs images à la fois.</p>
+                </li>
+                <li>
+                    <strong>Lancez le traitement</strong>
+                    <p>Cliquez sur "Supprimer les arrière-plans" et attendez que la barre de progression se termine.</p>
+                </li>
+                <li>
+                    <strong>Téléchargez vos images</strong>
+                    <p>Une fois terminé, téléchargez automatiquement le fichier ZIP contenant vos images sans arrière-plan.</p>
+                </li>
+            </ol>
+        </section>
+        
+        <section class="help-section">
+            <h2>🎯 Quel modèle choisir ?</h2>
+            <div class="models-guide">
+                <div class="model-card">
+                    <h3>🤖 Automatique (Recommandé)</h3>
+                    <p>L'IA analyse chaque image et sélectionne automatiquement le meilleur modèle. Idéal dans la plupart des cas.</p>
+                </div>
+                <div class="model-card">
+                    <h3>🎯 Modèle général</h3>
+                    <p>Bon pour tous types d'images, performances équilibrées entre qualité et vitesse.</p>
+                </div>
+                <div class="model-card">
+                    <h3>👤 Spécialisé personnes</h3>
+                    <p>Optimisé pour les portraits, selfies et photos de personnes. Meilleure précision sur les cheveux et contours humains.</p>
+                </div>
+                <div class="model-card">
+                    <h3>🎨 Haute qualité</h3>
+                    <p>Traitement premium pour les images complexes ou professionnelles. Plus lent mais plus précis.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="help-section">
+            <h2>📋 Formats et limites</h2>
+            <div class="specs-grid">
+                <div class="spec-item">
+                    <h3>Formats supportés</h3>
+                    <ul>
+                        <li>JPEG (.jpg, .jpeg)</li>
+                        <li>PNG (.png)</li>
+                        <li>GIF (.gif)</li>
+                        <li>WebP (.webp)</li>
+                    </ul>
+                </div>
+                <div class="spec-item">
+                    <h3>Limites techniques</h3>
+                    <ul>
+                        <li>Maximum 10MB par image</li>
+                        <li>Maximum 50MB au total</li>
+                        <li>Format de sortie: PNG avec transparence</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section class="help-section">
+            <h2>💡 Conseils pour de meilleurs résultats</h2>
+            <ul class="tips-list">
+                <li><strong>Bonne qualité d'image :</strong> Utilisez des images nettes et bien éclairées</li>
+                <li><strong>Contraste élevé :</strong> Un bon contraste entre le sujet et l'arrière-plan améliore les résultats</li>
+                <li><strong>Évitez les fonds complexes :</strong> Les arrière-plans unis donnent de meilleurs résultats</li>
+                <li><strong>Taille optimale :</strong> Les images entre 500px et 2000px donnent les meilleurs résultats</li>
+            </ul>
+        </section>
+        
+        <section class="help-section">
+            <h2>🔧 Résolution de problèmes</h2>
+            <div class="troubleshooting">
+                <div class="problem-solution">
+                    <h3>❌ "Aucun fichier sélectionné"</h3>
+                    <p>Assurez-vous de sélectionner au moins une image valide avant de cliquer sur le bouton de traitement.</p>
+                </div>
+                <div class="problem-solution">
+                    <h3>❌ "Fichier trop volumineux"</h3>
+                    <p>Réduisez la taille de vos images ou utilisez un format plus compressé comme JPEG.</p>
+                </div>
+                <div class="problem-solution">
+                    <h3>❌ Résultat peu satisfaisant</h3>
+                    <p>Essayez un autre modèle ou améliorez la qualité/contraste de votre image source.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+{% endblock %}

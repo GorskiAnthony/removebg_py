@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}{{ title }} - Suppression d'arrière-plan{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="error-page">
+        <div class="error-icon">❌</div>
+        <h1 class="error-title">{{ title or "Erreur" }}</h1>
+        <p class="error-message">{{ message or "Une erreur inattendue s'est produite." }}</p>
+        <div class="error-actions">
+            <a href="{{ url_for('main.index') }}" class="btn-primary">
+                <span class="btn-icon">🏠</span>
+                <span class="btn-text">Retour à l'accueil</span>
+            </a>
+            <button onclick="history.back()" class="btn-secondary">
+                <span class="btn-icon">↶</span>
+                <span class="btn-text">Page précédente</span>
+            </button>
+        </div>
+    </div>
+</div>
+{% endblock %}
